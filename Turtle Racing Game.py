@@ -69,7 +69,8 @@ random.shuffle(COLORS)
 colors = COLORS[:racers]
 
 winner = race(colors)
-print(winner)
+print("The winner is the turtle with colour:", winner)
+time.sleep(5)
 
 
 
